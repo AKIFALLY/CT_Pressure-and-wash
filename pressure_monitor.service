@@ -1,0 +1,14 @@
+[Unit]
+Description=Pressure Test Monitor Service
+After=network.target
+
+[Service]
+Type=simple
+User=akifally
+WorkingDirectory=/home/akifally/pressure and wash
+ExecStart=/usr/bin/python3 "/home/akifally/pressure and wash/pressure_monitor.py"
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,14 @@
+[Unit]
+Description=Mitsubishi PLC Reader Service
+After=network.target
+
+[Service]
+Type=simple
+User=akifally
+WorkingDirectory=/home/akifally/pressure and wash
+ExecStart=/usr/bin/python3 "/home/akifally/pressure and wash/plc_reader.py"
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

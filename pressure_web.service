@@ -1,0 +1,15 @@
+[Unit]
+Description=Pressure Test Web Server
+After=network.target
+
+[Service]
+Type=simple
+User=akifally
+Group=akifally
+WorkingDirectory=/home/akifally/pressure and wash
+ExecStart=/usr/bin/python3 "/home/akifally/pressure and wash/web_server.py"
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
